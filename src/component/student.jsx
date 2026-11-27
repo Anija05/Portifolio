@@ -179,15 +179,16 @@ function App() {
           ))}
         </div>
         <div className="projects-note"><span>✳</span> These are personal project concepts — more real-world work coming soon.</div>
-      </section>
-
-      <footer className="footer section-wrap">
-        <span>Designed & built with curiosity <b>✳</b> © {new Date().getFullYear()} Anija</span>
         <div className="profile-links" aria-label="Profile links">
+          <span>CONNECT</span>
           <a href="mailto:anija@example.com">Email</a>
           <a href="https://github.com/anija" target="_blank" rel="noopener noreferrer">GitHub</a>
           <a href="https://www.linkedin.com/in/anija/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
         </div>
+      </section>
+
+      <footer className="footer section-wrap">
+        <span>Designed & built with curiosity <b>✳</b> © {new Date().getFullYear()} Anija</span>
         <a className="back-top" href="#home">BACK TO TOP ↑</a>
       </footer>
     </main>
