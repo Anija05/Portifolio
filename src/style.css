@@ -235,6 +235,10 @@ button { color: inherit; }
 .footer-brand .brand-name { font-size: 15px; }
 .footer > span { color: #94a3b8; font-size: 9px; }
 .footer > span b { color: var(--orange); padding: 0 4px; }
+.profile-links { display: flex; align-items: center; gap: 14px; }
+.profile-links a { color: #94a3b8; font: 9px var(--mono); text-transform: uppercase; letter-spacing: .5px; }
+.profile-links a:hover { color: var(--orange); }
+.profile-links a:focus-visible { outline: 2px solid #fdba74; outline-offset: 4px; }
 .back-top { color: #94a3b8; font: 8px var(--mono); letter-spacing: .5px; }
 .back-top:hover { color: var(--orange); }
 
