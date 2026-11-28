@@ -101,10 +101,6 @@ function App() {
         <div className="hero-art">
           <div className="portrait-scene">
             <img className="portrait-image" src={profileImage} alt="Anija" />
-            <div className="portrait-badge"><span>✳</span> PROFILE PHOTO</div>
-            <div className="portrait-caption">
-              <strong>Anija</strong>
-            </div>
           </div>
         </div>
         <a className="scroll-cue" href="#about"><span /> SCROLL TO EXPLORE</a>
@@ -148,8 +144,22 @@ function App() {
         </div>
       </section>
 
+      <section className="education section-wrap" id="education">
+        <div className="section-label"><span>03</span> MY EDUCATION</div>
+        <div className="education-card">
+          <div className="education-degree">
+            <span className="education-icon">CS</span>
+            <div>
+              <small>BACHELOR’S DEGREE</small>
+              <h2>Computer Science and Engineering</h2>
+            </div>
+          </div>
+          <p>Building a strong foundation in software development, computer systems, programming, and problem-solving.</p>
+        </div>
+      </section>
+
       <section className="projects section-wrap" id="projects">
-        <div className="section-label"><span>03</span> MY PROJECTS</div>
+        <div className="section-label"><span>04</span> MY PROJECTS</div>
         <div className="projects-heading">
           <h2>A few things<br /><span>I’ve been making.</span></h2>
           <p>A collection of ideas, experiments, and projects<br />made with care and a healthy dose of curiosity.</p>
@@ -179,7 +189,7 @@ function App() {
       </section>
 
       <section className="contact section-wrap" id="contact">
-        <div className="section-label"><span>04</span> CONTACT</div>
+        <div className="section-label"><span>05</span> CONTACT</div>
         <div className="contact-heading">
           <h2>Let’s connect.</h2>
           <p>Find me across email and social profiles.</p>

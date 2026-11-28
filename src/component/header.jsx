@@ -3,7 +3,9 @@ import React, { useState } from "react";
 const links = [
   { label: "About", href: "#about" },
   { label: "Skills", href: "#skills" },
+  { label: "Education", href: "#education" },
   { label: "My Projects", href: "#projects" },
+  { label: "Contact", href: "#contact" },
 ];
 
 function Header() {

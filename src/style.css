@@ -63,7 +63,7 @@ button { color: inherit; }
 .brand-mark span { color: #38bdf8; }
 .brand-name { font: 700 18px var(--display); letter-spacing: -.3px; color: #f8fafc; }
 .brand-name > span { color: #dbeafe; font-weight: 500; }
-.site-nav { display: flex; align-items: center; gap: 36px; }
+.site-nav { display: flex; align-items: center; gap: 25px; }
 .site-nav > a:not(.nav-cta) { color: #fb923c; font-size: 18px; font-weight: 700; transition: color .2s ease; }
 .site-nav > a:not(.nav-cta):hover { color: #fdba74; }
 .text-link:hover { color: var(--orange); }
@@ -125,10 +125,6 @@ button { color: inherit; }
 .hero-art { position: absolute; width: 45%; height: 400px; right: 0; top: 80px; display: grid; place-items: center; }
 .portrait-scene { position: relative; width: min(330px, 90%); aspect-ratio: 1; overflow: hidden; border-radius: 50%; background: #1d4ed8; box-shadow: 0 24px 48px #38bdf828; }
 .portrait-image { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 25%; }
-.portrait-badge { position: absolute; top: 22px; left: 50%; z-index: 4; padding: 9px 11px; border: 1px solid #28466f; border-radius: 5px; background: #0d1b2d; color: #dbeafe; font: 8px var(--mono); letter-spacing: .5px; transform: translateX(-50%); }
-.portrait-badge span { margin-right: 5px; color: var(--orange); font-size: 12px; }
-.portrait-caption { position: absolute; z-index: 4; right: 0; bottom: 0; left: 0; display: flex; flex-direction: column; align-items: center; gap: 4px; padding: 19px 30px 25px; background: linear-gradient(transparent, #2e2a25c9); color: white; text-align: center; }
-.portrait-caption strong { color: #f8fafc; font: 700 23px var(--display); }
 .scroll-cue { position: absolute; left: 0; bottom: 27px; display: flex; align-items: center; gap: 9px; color: #a39a90; font: 9px var(--mono); letter-spacing: .9px; }
 .scroll-cue span { width: 25px; height: 1px; background: #d3c8bc; }
 
@@ -159,6 +155,14 @@ button { color: inherit; }
 .skill-card-3 .skill-icon { font-size: 18px; }
 .skill-type { display: block; margin-top: 14px; color: #94a3b8; font: 8px var(--mono); text-transform: uppercase; letter-spacing: .5px; }
 .skill-card h3 { margin: 4px 0 0; font: 700 16px var(--display); }
+
+.education { padding: 58px 0 62px; border-top: 1px solid var(--line); }
+.education-card { display: grid; grid-template-columns: 1.2fr .8fr; align-items: center; gap: 50px; margin-top: 28px; padding: 30px; border: 1px solid #70401f; border-radius: 10px; background: #17151a; }
+.education-degree { display: flex; align-items: center; gap: 18px; }
+.education-icon { flex: 0 0 58px; height: 58px; display: grid; place-items: center; border-radius: 12px; background: #4a2b11; color: #fdba74; font: 700 13px var(--mono); }
+.education-degree small { color: #94a3b8; font: 9px var(--mono); letter-spacing: .7px; }
+.education-degree h2 { margin: 7px 0 0; color: var(--orange); font: 700 clamp(24px, 2.8vw, 34px)/1.25 var(--display); letter-spacing: -1px; }
+.education-card > p { margin: 0; padding-left: 24px; border-left: 2px solid #9a4f18; color: #b7c7dd; font-size: 14px; line-height: 1.8; }
 
 .projects { padding: 58px 0 70px; border-top: 1px solid var(--line); }
 .projects > .section-label { color: #fdba74; font-weight: 700; }
@@ -303,6 +307,12 @@ button { color: inherit; }
   .project-card { grid-template-columns: 1fr; gap: 18px; padding: 16px; }
   .project-visual { height: 220px; }
   .project-info > p { min-height: 0; }
+  .education { padding: 43px 0 48px; }
+  .education-card { grid-template-columns: 1fr; gap: 18px; margin-top: 23px; padding: 20px; }
+  .education-degree { align-items: flex-start; }
+  .education-icon { flex-basis: 50px; height: 50px; }
+  .education-degree h2 { font-size: 28px; }
+  .education-card > p { padding: 0 0 0 16px; font-size: 13px; }
   .projects-note { line-height: 1.6; }
   .footer { padding: 19px 0; flex-wrap: wrap; }
   .footer > span { order: 3; width: 100%; }
