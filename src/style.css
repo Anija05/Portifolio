@@ -243,6 +243,7 @@ button { color: inherit; }
 .contact-links > a:hover { transform: translateY(-4px); border-color: #fb923c; }
 .contact-links > a:focus-visible { outline: 2px solid #fdba74; outline-offset: 4px; }
 .contact-icon { width: 42px; height: 42px; display: grid; place-items: center; border-radius: 8px; background: #4a2b11; color: #fdba74; font: 700 11px var(--mono); }
+.contact-icon svg { width: 22px; height: 22px; fill: currentColor; }
 .contact-links small, .contact-links strong { display: block; }
 .contact-links small { color: #94a3b8; font: 8px var(--mono); letter-spacing: .6px; }
 .contact-links strong { margin-top: 4px; color: #f8fafc; font-size: 14px; }
