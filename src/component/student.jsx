@@ -179,11 +179,30 @@ function App() {
           ))}
         </div>
         <div className="projects-note"><span>✳</span> These are personal project concepts — more real-world work coming soon.</div>
-        <div className="profile-links" aria-label="Profile links">
-          <span>CONNECT</span>
-          <a href="mailto:anija@example.com">Email</a>
-          <a href="https://github.com/anija" target="_blank" rel="noopener noreferrer">GitHub</a>
-          <a href="https://www.linkedin.com/in/anija/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      </section>
+
+      <section className="contact section-wrap" id="contact">
+        <div className="section-label"><span>04</span> CONTACT</div>
+        <div className="contact-heading">
+          <h2>Let’s connect.</h2>
+          <p>Find me across email and social profiles.</p>
+        </div>
+        <div className="contact-links">
+          <a href="mailto:anijass2005@gmail.com">
+            <span className="contact-icon">M</span>
+            <span><small>MAIL</small><strong>Email</strong></span>
+            <b aria-hidden="true">↗</b>
+          </a>
+          <a href="https://github.com/Anija05" target="_blank" rel="noopener noreferrer">
+            <span className="contact-icon">GH</span>
+            <span><small>CODE</small><strong>GitHub</strong></span>
+            <b aria-hidden="true">↗</b>
+          </a>
+          <a href="https://www.linkedin.com/in/anija-s-s/" target="_blank" rel="noopener noreferrer">
+            <span className="contact-icon">IN</span>
+            <span><small>NETWORK</small><strong>LinkedIn</strong></span>
+            <b aria-hidden="true">↗</b>
+          </a>
         </div>
       </section>
 
