@@ -2,6 +2,7 @@ import React from "react";
 import quizImage from "../assets/quiz.png";
 import templifyImage from "../assets/templify.png";
 import boutiqueImage from "../assets/boutique.png";
+import profileImage from "../assets/profile.png";
 
 const skills = [
   { name: "HTML", symbol: "</>", type: "Structure" },
@@ -98,12 +99,8 @@ function App() {
           <div className="hero-footnote"><span>✳</span> Frontend-minded. Full-stack curious.</div>
         </div>
         <div className="hero-art">
-          <div className="portrait-scene" role="img" aria-label="Profile illustration for Anija">
-            <div className="portrait-halo" />
-            <div className="portrait-avatar">
-              <span className="portrait-avatar-head" />
-              <span className="portrait-avatar-body" />
-            </div>
+          <div className="portrait-scene">
+            <img className="portrait-image" src={profileImage} alt="Anija" />
             <div className="portrait-badge"><span>✳</span> PROFILE PHOTO</div>
             <div className="portrait-caption">
               <strong>Anija</strong>

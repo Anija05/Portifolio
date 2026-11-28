@@ -123,13 +123,8 @@ button { color: inherit; }
 .hero-footnote { margin-top: 53px; color: #94a3b8; font-size: 10px; }
 .hero-footnote span { color: var(--orange); font-size: 14px; vertical-align: -1px; margin-right: 5px; }
 .hero-art { position: absolute; width: 45%; height: 400px; right: 0; top: 80px; display: grid; place-items: center; }
-.portrait-scene { position: relative; width: min(330px, 90%); aspect-ratio: 1; overflow: hidden; border-radius: 50%; background: linear-gradient(155deg, #0f2f60 0%, #155ba6 55%, #38bdf8 100%); box-shadow: 0 24px 48px #38bdf828; }
-.portrait-halo { position: absolute; width: 255px; height: 255px; top: 22px; left: 50%; border-radius: 50%; background: #b8e6ef; transform: translateX(-50%); }
-.portrait-avatar { position: absolute; width: 245px; height: 282px; top: 48px; left: 50%; transform: translateX(-50%); }
-.portrait-avatar-head { position: absolute; z-index: 2; width: 94px; height: 112px; top: 40px; left: 50%; border-radius: 48% 48% 45% 45%; background: #c98d70; transform: translateX(-50%); }
-.portrait-avatar::before { content: ""; position: absolute; z-index: 3; width: 103px; height: 66px; top: 28px; left: 50%; border-radius: 52% 52% 36% 36%; background: #453b35; transform: translateX(-50%) rotate(-5deg); }
-.portrait-avatar-body { position: absolute; z-index: 1; width: 232px; height: 170px; bottom: 0; left: 50%; border-radius: 48% 48% 0 0; background: #1d4ed8; transform: translateX(-50%); }
-.portrait-avatar-body::after { content: ""; position: absolute; top: 0; left: 50%; width: 52px; height: 55px; background: #fbf5eb; clip-path: polygon(0 0, 100% 0, 50% 100%); transform: translateX(-50%); }
+.portrait-scene { position: relative; width: min(330px, 90%); aspect-ratio: 1; overflow: hidden; border-radius: 50%; background: #1d4ed8; box-shadow: 0 24px 48px #38bdf828; }
+.portrait-image { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 25%; }
 .portrait-badge { position: absolute; top: 22px; left: 50%; z-index: 4; padding: 9px 11px; border: 1px solid #28466f; border-radius: 5px; background: #0d1b2d; color: #dbeafe; font: 8px var(--mono); letter-spacing: .5px; transform: translateX(-50%); }
 .portrait-badge span { margin-right: 5px; color: var(--orange); font-size: 12px; }
 .portrait-caption { position: absolute; z-index: 4; right: 0; bottom: 0; left: 0; display: flex; flex-direction: column; align-items: center; gap: 4px; padding: 19px 30px 25px; background: linear-gradient(transparent, #2e2a25c9); color: white; text-align: center; }
@@ -289,8 +284,6 @@ button { color: inherit; }
   .hero-footnote { margin-top: 28px; }
   .hero-art { position: relative; width: 100%; height: 360px; top: auto; right: auto; margin: 28px 0 0; transform: none; }
   .portrait-scene { width: min(290px, 84%); }
-  .portrait-halo { width: 220px; height: 220px; }
-  .portrait-avatar { top: 30px; transform: translateX(-50%) scale(.92); transform-origin: top center; }
   .scroll-cue { bottom: 14px; }
   .about, .projects { padding: 43px 0 48px; }
   .about-content { grid-template-columns: 1fr; gap: 18px; margin: 25px 0 34px; }
